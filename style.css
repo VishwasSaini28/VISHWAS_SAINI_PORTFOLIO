@@ -65,3 +65,13 @@ footer{text-align:center;color:var(--muted);padding:30px;font-size:14px;border-t
 /* About card photo (put your picture at images/vishwas1.png) */
 .pc .top .pimg{width:130px;height:160px;flex:none;object-fit:cover;object-position:top;border-radius:10px;background:#0c0d10}
 .ghost h2::after{display:none}
+
+/* Hamburger (three-line) menu */
+.burger{background:none;border:0;cursor:pointer;width:40px;height:40px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:8px}
+.burger span{display:block;height:3px;border-radius:2px;background:#e5e9f2;transition:.3s}
+.burger.on span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+nav #menu{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;gap:0;background:#020b18;border-bottom:1px solid var(--line);padding:8px 5vw 16px}
+nav #menu.open{display:flex}
+nav #menu a{padding:12px 0;border-bottom:1px solid var(--line)!important}
