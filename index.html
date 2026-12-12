@@ -5,9 +5,22 @@
 <title>Vishwas Saini | AI/ML Engineer & Data Science Professional</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Hamburger (three-line) menu */
+.burger{background:none;border:0;cursor:pointer;width:40px;height:40px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:8px}
+.burger span{display:block;height:3px;border-radius:2px;background:#e5e9f2;transition:.3s}
+.burger.on span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+nav #menu{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;gap:0;background:#020b18;border-bottom:1px solid #1f3b46;padding:8px 5vw 16px}
+nav #menu.open{display:flex}
+nav #menu a{padding:12px 0;border-bottom:1px solid #1f3b46!important}
+</style>
 </head>
 <body>
-<nav><b>Vishwas Saini</b><div><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#github">GitHub</a><a href="#contact">Contact</a></div></nav>
+<nav><b>Vishwas Saini</b>
+<button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<div id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#github">GitHub</a><a href="#contact">Contact</a></div></nav>
 
 <section id="home"><div class="h2c"><div class="hc"><h3>HELLO!</h3><h1>I’m <span>Vishwas</span><br><strong>Saini</strong></h1><h2>AI &amp; Data Science Professional</h2><a href="#projects" class="work-btn">MY WORKS</a></div><div class="hi2"><div class="avatar-container"><div class="avatar-glow"></div><img src="images/vishwas.png" alt="Vishwas Saini Avatar" class="avatar" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><svg class="av" style="display:none" viewBox="0 0 200 230" aria-label="Cartoon avatar of Vishwas"><path d="M8 230C8 172 44 150 100 150s92 22 92 80z" fill="#e8445a"/><rect x="86" y="116" width="28" height="38" rx="10" fill="#c58f67"/><path d="M68 144l32 40-14-46zM132 144l-32 40 14-46z" fill="#2b3358"/><path d="M76 150l22 28M86 142l16 30M124 150l-22 28M114 142l-16 30" stroke="#dfe3f2" stroke-width="1.600" opacity=".7"/><path d="M78 150Q100 174 122 150" fill="none" stroke="#c0334a" stroke-width="3"/><ellipse cx="64" cy="88" rx="6" ry="10" fill="#cf9970"/><ellipse cx="136" cy="88" rx="6" ry="10" fill="#cf9970"/><ellipse cx="100" cy="84" rx="36" ry="44" fill="#dba67e"/><path d="M64 86C62 130 80 142 100 142s38-12 36-56c-6 18-16 22-36 22S70 104 64 86z" fill="#1c1a1a"/><path d="M83 106Q100 98 117 106Q100 112 83 106z" fill="#1c1a1a"/><path d="M92 119Q100 124 108 119" stroke="#e5a893" stroke-width="2.800" fill="none" stroke-linecap="round"/><path d="M100 88l-3 14q3 3 6 0" stroke="#b97d58" stroke-width="2" fill="none"/><ellipse cx="86" cy="82" rx="5.500" ry="3.400" fill="#fff"/><ellipse cx="114" cy="82" rx="5.500" ry="3.400" fill="#fff"/><circle cx="86" cy="82" r="2.600" fill="#3d4b52"/><circle cx="114" cy="82" r="2.600" fill="#3d4b52"/><path d="M75 74Q86 68 96 73M104 73Q114 68 125 74" stroke="#1c1a1a" stroke-width="4.500" fill="none" stroke-linecap="round"/><path d="M62 80C52 40 78 16 106 18c28 2 44 24 34 62-4-20-12-28-26-30-18-4-38 0-52 30z" fill="#1c1a1a"/><path d="M80 34Q104 22 126 34" stroke="#40424a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="100" cy="62" rx="3" ry="6.500" fill="#e11d2e"/></svg></div></div></div><div class="wave wave-one"></div><div class="wave wave-two"></div></section>
 
@@ -105,6 +118,12 @@ for(var j=i+1;j<N.length;j++){var b=N[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<150)
 for(var k=0;k<N.length;k++){var n=N[k];if(n.g){x.shadowColor="#22d3ee";x.shadowBlur=16}else x.shadowBlur=0;x.fillStyle=n.g?"#22d3ee":"#2563eb";x.beginPath();x.arc(n.x,n.y,n.g?5:3.5,0,6.283);x.fill()}
 x.shadowBlur=0;if(!reduce)requestAnimationFrame(draw)}
 draw()})();
+</script>
+<script>
+(function(){var b=document.querySelector(".burger"),m=document.getElementById("menu");
+function t(o){m.classList.toggle("open",o);b.classList.toggle("on",o);b.setAttribute("aria-expanded",o)}
+b.addEventListener("click",function(){t(!m.classList.contains("open"))});
+m.addEventListener("click",function(e){if(e.target.tagName==="A")t(false)});})();
 </script>
 </body>
 </html>
